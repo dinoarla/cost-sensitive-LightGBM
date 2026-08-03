@@ -38,4 +38,5 @@ Thumbs.db
 
 # Files and Folders #
 ######################
-data/
+data/dataset-automl-final-170525.csv
+xgb_tuned_cost_sensitive.pkl
